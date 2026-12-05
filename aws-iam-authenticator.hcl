@@ -15,7 +15,8 @@ version "0.4.0" "0.5.3" "0.5.5" "0.5.6" "0.5.7" "0.5.9" "0.5.11" "0.5.10" "0.5.1
         "0.6.2" "0.6.10" "0.6.11" "0.6.14" "0.6.21" "0.6.22" "0.6.23" "0.6.24" "0.6.25"
         "0.6.26" "0.6.27" "0.6.28" "0.6.29" "0.6.30" "0.6.31" "0.7.1" "0.7.2" "0.7.3" "0.7.4"
         "0.7.5" "0.7.6" "0.7.7" "0.7.8" "0.7.9" "0.7.10" "0.7.11" "0.7.12" "0.7.13" "0.7.14"
-        "0.7.15" "0.7.16" "0.7.17" "0.7.18" "0.7.19" "0.7.20" "0.7.22" "0.7.23" "0.7.24" {
+        "0.7.15" "0.7.16" "0.7.17" "0.7.18" "0.7.19" "0.7.20" "0.7.22" "0.7.23" "0.7.24"
+        "0.7.25" {
   auto-version {
     github-release = "kubernetes-sigs/aws-iam-authenticator"
   }
@@ -116,4 +117,6 @@ sha256sums = {
   "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.23/aws-iam-authenticator_0.7.23_darwin_amd64": "01ef933593470a27454aa49f7d88174c606e26b1f337ef23cbe1e62a39682f30",
   "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_darwin_amd64": "d847e6bea0310912b6deb5431b60ad668232233a75133e027b74b6e508c9f92a",
   "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_linux_amd64": "136e41012ee248d1949ec7b512ac37ec79830f2ab196484f8e650e29e57ad853",
+  "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_linux_amd64": "c9fea917388c9d629425220269a638ece73ce28fa7293f535f70e80912b21972",
+  "https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_darwin_amd64": "ef46594e42044ef792f0baf3796db0f052007db738bb592b45e2e4d465e8e3a3",
 }
