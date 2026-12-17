@@ -23,7 +23,7 @@ version "3.33.3" "3.34.0" "3.34.1" "3.35.0" "3.35.1" "3.35.2" "3.36.0" "3.36.1"
         "3.137.1" "3.137.2" "4.0.0" "4.0.1" "4.0.2" "4.0.3" "4.0.4" "4.0.5" "4.0.6" "4.0.7"
         "4.0.8" "4.0.9" "4.1.0" "4.2.0" "4.2.1" "4.3.0" "4.4.0" "4.6.0" "4.7.0" "4.8.0" "4.8.1"
         "4.9.0" "4.10.1" "4.10.2" "4.11.0" "4.12.0" "4.13.0" "4.14.0" "4.15.0" "4.17.0"
-        "4.18.0" "4.19.0" "4.20.0" "4.22.0" {
+        "4.18.0" "4.19.0" "4.20.0" "4.22.0" "4.23.0" {
   auto-version {
     github-release = "buildkite/agent"
   }
@@ -782,4 +782,8 @@ sha256sums = {
   "https://github.com/buildkite/agent/releases/download/v4.22.0/buildkite-agent-darwin-arm64-4.22.0.tar.gz": "9e0631780b5cfaddbdf41bfe9ca31a7c3d80caa3ee0e2052b50d93b2a1e0ced7",
   "https://github.com/buildkite/agent/releases/download/v4.22.0/buildkite-agent-linux-amd64-4.22.0.tar.gz": "c0b83df19343b599496c50deb9b797bb22f103c58170a355c57dbe1dc71a6d30",
   "https://github.com/buildkite/agent/releases/download/v4.22.0/buildkite-agent-linux-arm64-4.22.0.tar.gz": "ac81863b9c6803940ea457473dadad44c50dce6c0d456ca5fd2494a4340dd103",
+  "https://github.com/buildkite/agent/releases/download/v4.23.0/buildkite-agent-linux-amd64-4.23.0.tar.gz": "c2f69cd9572b3ca9b304a967e08001af058ab2ce780f12017844e722cda06c44",
+  "https://github.com/buildkite/agent/releases/download/v4.23.0/buildkite-agent-darwin-arm64-4.23.0.tar.gz": "47f0fece420fa6dafec3be70141fd01c490858890abc749e926b3d8cbfa9c528",
+  "https://github.com/buildkite/agent/releases/download/v4.23.0/buildkite-agent-darwin-amd64-4.23.0.tar.gz": "1cfeb2504e53c0a9120d6d47b11cd1594ef8628b15a6f58ff8d83ec6dd23cd1d",
+  "https://github.com/buildkite/agent/releases/download/v4.23.0/buildkite-agent-linux-arm64-4.23.0.tar.gz": "2ac9d29b798dad1285bc727778095ef213e7d12df287e3fc7bb26aaa36daab67",
 }
